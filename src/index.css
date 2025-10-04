@@ -1,0 +1,76 @@
+/* Import Playfair Display for headings/logo and Inter for body text */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap");
+
+@import "tailwindcss";
+
+/* Custom variants */
+@custom-variant dark (&:where(.dark, .dark *));
+@custom-variant light (&:where(.light, .light *));
+
+/* Default (Dark Mode) — your primary theme */
+:root {
+  --hero-background-color: #0a1424;
+  --feature-background-color: #101b30;
+  --cta-background-color: #d4af37;
+  --primary-text: #ffffff;
+  --secondary-text: #bfc5cf;
+  --accent-text: #d4af37;
+  --hover: #b38f2c;
+}
+
+/* Light mode overrides */
+.light {
+  --hero-background-color: #f5f5f5;
+  --feature-background-color: #e0e4ec;
+  --cta-background-color: #2c2c2c;
+  --primary-text: #101010;
+  --secondary-text: #333333;
+  --accent-text: #b8860b;
+  --hover: #444444;
+}
+
+* {
+  font-family: "Inter", sans-serif;
+  box-sizing: border-box;
+  overflow-x: hidden;
+  /* transition-all duration-500 ease-in-out */
+}
+html,
+body {
+  scroll-behavior: smooth;
+}
+
+.primary-color {
+  color: var(--primary-text);
+}
+
+.secondary-color {
+  color: var(--secondary-text);
+}
+
+.accent-color {
+  color: var(--accent-text);
+}
+
+.heading {
+  font-family: "Playfair Display", serif;
+}
+
+.hero {
+  background-color: var(--hero-background-color);
+  color: var(--primary-text);
+}
+
+.feature {
+  background-color: var(--feature-background-color);
+  color: var(--secondary-text);
+}
+
+.cta {
+  background-color: var(--cta-background-color);
+  color: var(--primary-text);
+}
+
+.cta:hover {
+  background-color: var(--hover);
+}
