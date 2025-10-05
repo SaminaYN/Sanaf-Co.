@@ -1,19 +1,14 @@
-import about from "./about.png";
-import abooutAnouther from "./angle-watch.png";
-import one from "./one.jpg";
-import two from "./two.jpg";
-import three from "./three.jpg";
-import four from "./four.jpg";
-import five from "./five.jpg";
+import about from "./about.webp";
+import abooutAnouther from "./angle-watch.webp";
+import one from "./one.webp";
+import two from "./two.webp";
+import three from "./three.webp";
+import four from "./four.webp";
+import five from "./five.webp";
 import six from "./six.jpg";
 import eight from "./eight.jpg";
 import nine from "./nine.jpg";
-import feature from "./feature.png";
-import feature2 from "./feature2.png";
-import feature3 from "./feature3.png";
-import flat from "./flat.png";
-import flat2 from "./flat2.png";
-import simpleBlust from "./simple-blust.png";
+import feature from "./feature.webp";
 import logo from "./logo.svg";
 import logo_dark from "./logo_dark.svg";
 
@@ -44,13 +39,9 @@ export const assets = {
   eight,
   nine,
   feature,
-  feature2,
-  feature3,
-  flat,
-  flat2,
+
   about,
   abooutAnouther,
-  simpleBlust,
 
   logo_dark,
   logo,

@@ -8,7 +8,7 @@ const CallToAction = () => {
     },
     visible: {
       opacity: 1,
-      staggerChildren: 0.5,
+      staggerChildren: 0.2,
     },
   };
 
@@ -21,7 +21,10 @@ const CallToAction = () => {
     },
   };
   return (
-    <section id="order" className="flex flex-col hero text-white max-h-screen py-8 px-4 sm:px-12 lg:px-24 xl:px-40 items-center justify-center gap-6 overflow-hidden">
+    <section
+      id="order"
+      className="flex flex-col bg-[#0a1424] light:bg-[#f0ece8] text-white light:text-[var(--primary-color)] max-h-screen py-8 px-4 sm:px-12 lg:px-24 xl:px-40 items-center justify-center gap-6 overflow-hidden"
+    >
       <motion.div
         variants={containervariant}
         initial="hidden"
@@ -42,7 +45,7 @@ const CallToAction = () => {
 
         <motion.p
           variants={childVariant}
-          className="text-gray-300 text-base tracking-wider text-center"
+          className="text-gray-300 light:text-[var(--secondary-color)] text-base tracking-wider text-center"
         >
           From boardrooms to adventures, our watches adapt to your rhythm.
           Minimalist. Reliable. Iconic. Wherever life takes you, you’re in sync

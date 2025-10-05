@@ -1,39 +1,25 @@
-. Features Section (Middle)
+Sanaf Co
 
-Option A: Keep white background → for contrast
+Sanaf Co is a modern and responsive frontend application built with React, Tailwind CSS, and Framer Motion. It features smooth animations, interactive UI elements, and a fully responsive design, providing an engaging user experience.
 
-Background: #ffffff
+Demo
 
-Heading: #0a1424 (Navy text)
+Add a link to your live demo if available:
 
-Subtext: #333333 or #444 (Dark gray)
+Features
 
-Feature Icons/Accents: Gold #d4af37
+Responsive Design: Works seamlessly on mobile, tablet, and desktop.
 
-👉 Makes the watch photos & icons pop.
+Smooth Animations: Built with Framer Motion for dynamic UI transitions.
 
-Option B: Keep it slightly tinted navy → to stay premium
+Modular Components: Reusable and maintainable React component structure.
 
-Background: #101b30 (lighter navy shade)
+Tailwind CSS Styling: Easy to customize and extend with utility-first CSS.
 
-Text: White + light gray
+Tech Stack
 
-Icons/Highlights: Gold
+React – Frontend library for building UI components
 
----
+Tailwind CSS – Utility-first CSS framework for styling
 
-Perfect 👍 You want a light theme version. That means:
-
-Backgrounds mostly white / very light gray
-
-Text primarily dark navy (#0a1424)
-
-Accents still gold (#d4af37) for luxury look
-
-Hero section: instead of dark navy → keep it white/light, but we’ll use navy text + gold CTA
-
-Hero (white bg) → Navy text, gold CTA
-
-Features (light gray bg) → White cards, gold icons
-
-CTA (navy bg) → White text, gold button
+Framer Motion – For animations and transitions

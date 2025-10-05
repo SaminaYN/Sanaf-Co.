@@ -2,13 +2,42 @@
 <html lang="en" class="dark">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/ico" href="/favicon.ico" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/ico" href="/favicon.ico" />
+
+    <!-- 1️⃣ Preconnect: make font request faster -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <!-- 2️⃣ Preload font stylesheet: non-blocking -->
+    <link
+      rel="preload"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
+      as="style"
+      onload="this.rel='stylesheet'"
+    />
+
+    <!-- 3️⃣ Fallback font stylesheet for browsers with JS disabled -->
+    <noscript>
+      <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap"
+        rel="stylesheet"
+      />
+    </noscript>
+
+    <!-- 4️⃣ Preload hero image (largest contentful paint) -->
+    <link
+      rel="preload"
+      as="image"
+      href="/assets/abooutAnouther.webp"
+      type="image/webp"
+      fetchpriority="high"
+    />
+
     <meta
       name="description"
       content="Discover timeless luxury watches with precision design and modern style. Shop the latest collection today."
     />
-
     <title>SANAF CO.</title>
   </head>
   <body>
