@@ -102,6 +102,7 @@ export const socialMedia = [
 const Hero = ({ navHeight }) => {
   return (
     <section
+      id="home"
       style={{ height: `calc(100vh - ${navHeight}px)` }}
       className="hero w-full flex flex-col justify-between px-4 sm:px-12 lg:px-24 xl:px-40 box-border"
     >
@@ -111,7 +112,7 @@ const Hero = ({ navHeight }) => {
         <motion.div
           initial={{ y: 200, opacity: 0 }}
           animate={{ y: 0, opacity: 1 }}
-          transition={{ duration: 1.5, ease: easeOut }}
+          transition={{ duration: 1.5, ease: "easeOut" }}
           className="flex flex-1 flex-col gap-4 "
         >
           <h1 className="text-2xl sm:text-4xl font-bold tracking-wider leading-tight">
@@ -130,8 +131,8 @@ const Hero = ({ navHeight }) => {
             <button className="  bg-yellow-400 py-2 px-4 rounded-lg hover:scale-105 hover:shadow-2xl hover:shadow-black transition-transform">
               Shop Now
             </button>
-            <button className="border border-[#b8860b] py-2 px-4 rounded-lg hover:scale-105 hover:shadow-2xl hover:shadow-black transition-transform">
-              Explore Collection
+            <button className="hidden sm:block border border-[#b8860b] py-2 px-4 rounded-lg hover:scale-105 hover:shadow-2xl hover:shadow-black transition-transform">
+              <a href="#feature">Explore Collection</a>
             </button>
           </div>
         </motion.div>
@@ -176,7 +177,7 @@ const Hero = ({ navHeight }) => {
           className="px-4 py-2  hover:bg-yellow-400 hover:rounded-lg
          hover:text-black transition-colors cursor-pointer"
         >
-          Explore
+          <a href="#feature">Explore</a>
         </button>
 
         {/* Horizontal line after button */}

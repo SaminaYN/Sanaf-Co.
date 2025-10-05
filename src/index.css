@@ -71,6 +71,3 @@ body {
   color: var(--primary-text);
 }
 
-.cta:hover {
-  background-color: var(--hover);
-}
